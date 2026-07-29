@@ -69,10 +69,10 @@ mvn clean package
 java -jar target/mindflow-1.0.0.jar
 ```
 
-Windows 用户也可以在项目根目录使用：
+Windows 用户可以在项目根目录打开 PowerShell 或命令提示符，执行同样的 Maven 命令：
 
 ```bat
-mvnw.cmd clean package
+mvn clean package
 ```
 
 ## 常用快捷键
