@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+
+# Maven wrapper cache and local build output
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE and operating-system files
+.vscode/
+*.class
+Thumbs.db
+.DS_Store
